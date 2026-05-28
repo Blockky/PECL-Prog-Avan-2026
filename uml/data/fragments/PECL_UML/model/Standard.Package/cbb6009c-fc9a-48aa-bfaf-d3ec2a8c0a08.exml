@@ -1,0 +1,27 @@
+<?xml version="1.0" ?>
+<!--GENERATED FILE, PLEASE DO NOT EDIT!!!--><EXT object="pecl_uml" version="4">
+  <OBJECT>
+    <ID name="pecl_uml" mc="Standard.Package" uid="cbb6009c-fc9a-48aa-bfaf-d3ec2a8c0a08"/>
+    <PID name="PECL_UML" mc="Standard.Project" uid="187e3761-62f0-4177-a368-27aa2a57667f"/>
+    <ATTRIBUTES>
+      <ATT name="IsInstantiable">false</ATT>
+      <ATT name="IsAbstract">false</ATT>
+      <ATT name="IsLeaf">false</ATT>
+      <ATT name="IsRoot">false</ATT>
+      <ATT name="Visibility">Public</ATT>
+      <ATT name="Name"><![CDATA[pecl_uml]]></ATT>
+      <ATT name="status">1970354901745664</ATT>
+    </ATTRIBUTES>
+    <DEPENDENCIES>
+      <COMP relation="OwnedElement">
+        <COMPID name="model" mc="Standard.Package" uid="8d9ccd03-66d3-458d-b0fd-c2f8a4f08b0f"/>
+        <COMPID name="controller" mc="Standard.Package" uid="711a14fb-9d43-41a3-8afd-0933617bfa58"/>
+        <COMPID name="view" mc="Standard.Package" uid="9d00c10c-441a-4e86-bc50-9297f9ec442a"/>
+        <COMPID name="Imports" mc="Standard.Package" uid="5b393c71-aefb-4460-b2f1-69577e34e876"/>
+      </COMP>
+      <COMP relation="Product">
+        <COMPID name="Diagrama de Clases" mc="Standard.ClassDiagram" uid="3bbd666b-1620-4422-970b-e461cff25b90"/>
+      </COMP>
+    </DEPENDENCIES>
+  </OBJECT>
+</EXT>

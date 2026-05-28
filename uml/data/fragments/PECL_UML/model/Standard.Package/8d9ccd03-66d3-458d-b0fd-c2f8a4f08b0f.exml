@@ -1,0 +1,23 @@
+<?xml version="1.0" ?>
+<!--GENERATED FILE, PLEASE DO NOT EDIT!!!--><EXT object="model" version="4">
+  <OBJECT>
+    <ID name="model" mc="Standard.Package" uid="8d9ccd03-66d3-458d-b0fd-c2f8a4f08b0f"/>
+    <PID name="pecl_uml" mc="Standard.Package" uid="cbb6009c-fc9a-48aa-bfaf-d3ec2a8c0a08"/>
+    <ATTRIBUTES>
+      <ATT name="IsInstantiable">false</ATT>
+      <ATT name="IsAbstract">false</ATT>
+      <ATT name="IsLeaf">false</ATT>
+      <ATT name="IsRoot">false</ATT>
+      <ATT name="Visibility">Public</ATT>
+      <ATT name="Name"><![CDATA[model]]></ATT>
+      <ATT name="status">1970354901745664</ATT>
+    </ATTRIBUTES>
+    <DEPENDENCIES>
+      <COMP relation="OwnedElement">
+        <COMPID name="Nino" mc="Standard.Class" uid="1d53cea8-53ad-4395-b73b-05ce6ada6687"/>
+        <COMPID name="Demogorgon" mc="Standard.Class" uid="48fe0bf1-7032-4154-80ab-b23df913672c"/>
+        <COMPID name="Portal" mc="Standard.Class" uid="1285df92-8269-41f4-9294-0f1bb5342faa"/>
+      </COMP>
+    </DEPENDENCIES>
+  </OBJECT>
+</EXT>

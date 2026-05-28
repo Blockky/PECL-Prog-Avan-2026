@@ -1,0 +1,20 @@
+<?xml version="1.0" ?>
+<!--GENERATED FILE, PLEASE DO NOT EDIT!!!--><EXT object="PECL_UML" version="4">
+  <OBJECT>
+    <ID name="PECL_UML" mc="Standard.Project" uid="187e3761-62f0-4177-a368-27aa2a57667f"/>
+    <ATTRIBUTES>
+      <ATT name="ProjectContext"></ATT>
+      <ATT name="ProjectDescr"></ATT>
+      <ATT name="Name"><![CDATA[PECL_UML]]></ATT>
+      <ATT name="status">1970354901745664</ATT>
+    </ATTRIBUTES>
+    <DEPENDENCIES>
+      <COMP relation="Model">
+        <COMPID name="pecl_uml" mc="Standard.Package" uid="cbb6009c-fc9a-48aa-bfaf-d3ec2a8c0a08"/>
+      </COMP>
+      <COMP relation="DiagramRoot">
+        <COMPID name="PECL_UML" mc="Infrastructure.DiagramSet" uid="25412e53-c7a8-48e3-a570-25a8cd8eec0a"/>
+      </COMP>
+    </DEPENDENCIES>
+  </OBJECT>
+</EXT>

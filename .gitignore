@@ -1,0 +1,6 @@
+/target
+/src/test
+/uml/.runtime
+/uml/data/backups
+/uml/data/.config
+hawkins.txt

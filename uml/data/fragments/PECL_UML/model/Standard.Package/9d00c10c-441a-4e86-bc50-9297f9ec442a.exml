@@ -1,0 +1,22 @@
+<?xml version="1.0" ?>
+<!--GENERATED FILE, PLEASE DO NOT EDIT!!!--><EXT object="view" version="4">
+  <OBJECT>
+    <ID name="view" mc="Standard.Package" uid="9d00c10c-441a-4e86-bc50-9297f9ec442a"/>
+    <PID name="pecl_uml" mc="Standard.Package" uid="cbb6009c-fc9a-48aa-bfaf-d3ec2a8c0a08"/>
+    <ATTRIBUTES>
+      <ATT name="IsInstantiable">false</ATT>
+      <ATT name="IsAbstract">false</ATT>
+      <ATT name="IsLeaf">false</ATT>
+      <ATT name="IsRoot">false</ATT>
+      <ATT name="Visibility">Public</ATT>
+      <ATT name="Name"><![CDATA[view]]></ATT>
+      <ATT name="status">1970354901745664</ATT>
+    </ATTRIBUTES>
+    <DEPENDENCIES>
+      <COMP relation="OwnedElement">
+        <COMPID name="VentanaPrincipal" mc="Standard.Class" uid="b38aa2dc-c21a-4ebf-a387-c92819a2a85e"/>
+        <COMPID name="ModuloRemoto" mc="Standard.Class" uid="08a51cc9-1bed-4f41-b352-44b2ccabe2dd"/>
+      </COMP>
+    </DEPENDENCIES>
+  </OBJECT>
+</EXT>
